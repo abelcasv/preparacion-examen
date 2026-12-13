@@ -1,6 +1,6 @@
 # Matriz de cobertura de las 175 páginas
 
-**Fuente revisada:** [Tema 3 - Métodos con restricciones.pdf](../parcial-2/diapositivas/Tema%203%20-%20Métodos%20con%20restricciones.pdf), PDF de 175 páginas. Se revisó texto y contenido visual (gráficos, diagramas, tablas, fórmulas, código y esquemas). La tabla procede del inventario de página por página y se complementa con las notas y el banco de este paquete.
+**Fuente revisada:** [Tema 3 - Métodos con restricciones.pdf](../diapositivas/Tema%203%20-%20Métodos%20con%20restricciones.pdf), PDF de 175 páginas. Se revisó texto y contenido visual (gráficos, diagramas, tablas, fórmulas, código y esquemas). La tabla procede del inventario de página por página y se complementa con las notas y el banco de este paquete.
 
 **Estados:** “Revisada; trazada” significa que la página fue inspeccionada y su contenido se ubicó en apuntes/preguntas o se justificó como separador. Las advertencias de errata se detallan en [errores y correcciones](errores-y-correcciones-fuente.md). Las páginas de ejercicios se utilizan para extraer estructura, formulación e interpretación teórica, sin entregar soluciones numéricas o código.
 
