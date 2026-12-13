@@ -41,7 +41,9 @@ Una rama solo se poda si esa cota no puede mejorar la incumbente. El ejemplo de 
 
 ### Límites del pseudocódigo de p. 95
 
-El esquema enseña la idea, pero no especifica tolerancia numérica para decidir si una variable es entera, ni gestiona explícitamente una relajación inicial inviable/no acotada o la ausencia de solución entera. La igualdad exacta de coma flotante \(x\in\mathbb Z^n\) no debe implementarse sin tolerancia.
+El esquema enseña la idea, pero la línea 3 inicializa \(x_{\rm best}\leftarrow x\) con la solución de la relajación LP antes de la comprobación de integralidad de la línea 8. La solución relajada puede ser fraccionaria y, por tanto, no factible para el problema entero. Si se agota la cola sin encontrar una solución entera, la línea 31 puede devolver ese punto fraccionario como \(x_{\rm best}\). El pseudocódigo impreso no trata correctamente el caso de no encontrar una incumbente entera. Esta observación describe el código de la diapositiva; no lo sustituye por una implementación corregida.
+
+Tampoco especifica tolerancia numérica para decidir si una variable es entera ni gestiona explícitamente una relajación inicial inviable/no acotada. La igualdad exacta de coma flotante \(x\in\mathbb Z^n\) no debe implementarse sin tolerancia. Si no se encuentra ninguna solución entera, la respuesta conceptual correcta es informar que no se halló una solución entera, no devolver el óptimo relajado como solución del problema entero.
 
 ## 4. Modelado con binarias
 
@@ -87,7 +89,7 @@ El ejemplo de vehículos (pp. 168–169) modela que un tipo es viable si se prod
 
 - Transporte fábrica–centro: cantidades enteras/no negativas, oferta y demanda (pp. 159–160); la fuente tiene discrepancia de capacidad e índices.
 - Docencia: cada asignatura se asigna a un profesor, respetando capacidades y prohibiciones (pp. 161–163).
-- Tarifas: \(y_i\) activa el coste fijo si se usa una compañía; \(x_i\le200y_i\) liga minutos y uso (pp. 164–165). La fuente expresa las tarifas variables en «céntimos» pero las usa como euros.
+- Tarifas: \(y_i\) activa el coste fijo si se usa una compañía; \(x_i\le200y_i\) liga minutos y uso (pp. 164–165). Q50 pregunta solo por esta relación. La fuente dice «máximo de 200 minutos» pero modela una igualdad de 200, y expresa las tarifas variables en «céntimos» mientras el objetivo las usa como euros; véase el análisis de ambas discrepancias en la auditoría.
 - Vehículos: los beneficios se dan como 2.000/3.000/4.000 euros por unidad, pero el objetivo usa coeficientes 2/3/4 y el resultado se expresa en euros; declarar si el objetivo está en miles de euros (pp. 168–169).
 - Turnos: \(x_j\) representa personas que empiezan el día \(j\); cada demanda diaria suma los turnos que cubren ese día (pp. 166–167).
 - Publicidad: enteros de anuncios, presupuestos, mínimos, máximos y lógica de incompatibilidad (pp. 173–175).

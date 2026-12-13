@@ -165,13 +165,16 @@ La desigualdad estricta \(>1\) también define una región abierta en esa fronte
 
 **Estudio:** capacidades como \(\sum_jx_{ij}\le\) oferta y demandas como \(\sum_ix_{ij}\ge d_j\), manteniendo registrada la cifra en conflicto.
 
-### 17. Unidades de tarifas telefónicas — pp. 164–165
+### 17. Máximo de minutos y unidades de tarifas — pp. 164–165
 
-**Fuente:** tarifas variables se describen como 0,25/0,21/0,22 “céntimos” por minuto; el objetivo usa esos números como euros/minuto y la solución impresa es 62 euros.
+**Fuente:** p. 164 presenta tarifas variables de 0,25/0,21/0,22 «céntimos» por minuto y dice que el cliente establece un **límite máximo** de 200 minutos. P. 165 minimiza \(0{,}25x_1+0{,}21x_2+0{,}22x_3+16y_1+25y_2+18y_3\) y exige \(x_1+x_2+x_3=200\); la solución impresa asigna los 200 minutos a Vodafone y declara 62 euros.
 
-**Corrección del auditor:** si “céntimos” es literal, hay factor 100. El resultado de 62 euros corresponde a coeficientes €0,25/€0,21/€0,22 por minuto (25/21/22 céntimos), no a 0,25 céntimos.
+**Corrección del auditor — dos discrepancias distintas:**
 
-**Estudio:** conservar el objetivo solo si la unidad se expresa en euros/minuto; si se mantienen céntimos, convertir a euros. No se altera la fuente.
+1. «Como máximo 200» se representa por \(x_1+x_2+x_3\le200\); la igualdad impresa exige exactamente 200. No son equivalentes. En el modelo sin una demanda mínima de llamadas ni obligación de usar el servicio, con tarifas positivas y variables no negativas, el problema con \(x_1+x_2+x_3\le200\) permite \(x_i=0,y_i=0\) y coste cero. No se puede inferir del PDF si el profesor pretendía imponer exactamente 200 minutos o incluir una demanda mínima omitida.
+2. Si «céntimos» se toma literalmente, los coeficientes de coste en euros son 0,0025/0,0021/0,0022 por minuto. Con exactamente 200 minutos y el coste fijo solo al activar una compañía, Telefónica sería la opción más barata: \(16+200(0{,}0025)=16{,}50\) euros. El valor de 62 euros corresponde a las tasas tratadas como euros por minuto (25/21/22 céntimos), no a 0,25/0,21/0,22 céntimos. Si el máximo literal se mantiene sin demanda mínima, el coste mínimo sigue siendo cero al no realizar llamadas.
+
+**Estudio:** distinguir el enunciado («máximo») del modelo impreso (igualdad) y conservar visible la discrepancia de unidades. Q50 solo pregunta por la ligadura lógica \(x_i\le M_i y_i\); no valida la ecuación de total de minutos, las unidades ni la solución impresa. No se altera la fuente ni se atribuye una intención al profesor.
 
 ### 18. Escala de beneficios — pp. 168–169
 
@@ -180,6 +183,24 @@ La desigualdad estricta \(>1\) también define una región abierta en esa fronte
 **Corrección del auditor:** el resultado concuerda si el objetivo está en miles de euros, pero no se declara la escala. Alternativamente, usar coeficientes 2.000, 3.000, 4.000 en euros.
 
 **Estudio:** declarar unidad del objetivo y del valor óptimo.
+
+### 19. Constante del coste de producción — pp. 148–149
+
+**Fuente:** p. 148 define los costes como \((3x^2+200)+(y^2+400)+(2z^2+300)\), cuya suma constante es 900. P. 149 escribe en el modelo \(3x^2+y^2+2z^2+1100\).
+
+**Comprobación del auditor:** hay una diferencia de 200 en la constante. En la distribución impresa \((x,y,z)=(200,600,300)\), el coste a partir del enunciado de p. 148 es 660.900; el modelo con +1100 daría 661.100. Como la constante no depende de las variables, no cambia las derivadas, el punto estacionario ni Q72, que pregunta solo por la igualdad de costes marginales.
+
+**Estudio:** usar el objetivo sin constante para derivar Q72 y no memorizar el total de p. 149 como si coincidiera con los costes de p. 148. Se documenta el error sin cambiar el PDF.
+
+### 20. Incumbente inicial en branch-and-bound — p. 95
+
+**Fuente:** la línea 1 obtiene \([x,y]\) con la relajación LP; la línea 3 fija \(x_{\rm best}\leftarrow x\); la comprobación de integralidad aparece después, en la línea 8; la línea 31 devuelve \(x_{\rm best}\).
+
+**Problema identificado:** la solución de la relajación pertenece al conjunto factible relajado, no necesariamente al conjunto factible entero. Si tras procesar la cola no se encuentra ninguna solución entera factible que reemplace la inicialización, el pseudocódigo puede devolver esa solución fraccionaria como «mejor». Por ello, el esquema no maneja correctamente el caso de que no haya incumbente entera. También deja sin especificar los estados de relajación inicial inviable/no acotada y una tolerancia numérica para integralidad.
+
+**Aclaración del auditor:** es un análisis del orden literal del pseudocódigo, no una corrección silenciosa de la diapositiva. Conceptualmente, solo una solución factible entera puede ser incumbente; si termina la búsqueda sin encontrar una, debe informarse que no se encontró solución entera, no devolver el punto relajado como solución del problema entero.
+
+**Estudio:** Q26 combina el papel de la relajación y esta limitación concreta. La nota distingue expresamente el algoritmo impreso de la interpretación correcta.
 
 ## Revisión del PDF de referencia del primer parcial
 
@@ -213,6 +234,9 @@ El análisis extendido se conserva en [el informe preliminar](informe-auditoria-
 - No uses como respuestas válidas las salidas incompatibles de pp. 146–147 ni el vector dimensionalmente inconsistente de p. 150.
 - En transporte, usa \(i=1,2,3\), \(j=1,2\), y conserva visible el conflicto 2.000/1.200 de la capacidad C.
 - Aclara las unidades telefónicas (euros por minuto frente a céntimos) y la escala de los beneficios de vehículos.
+- En pp. 164–165, no confundas el máximo de 200 minutos con la igualdad de 200 del modelo; Q50 solo evalúa la ligadura de activación.
+- En pp. 148–149, los costes suman 900 de constante, aunque p. 149 imprime 1100; el error no altera los costes marginales de Q72, pero sí el coste total.
+- En p. 95, no trates la solución de relajación asignada inicialmente a \(x_{\rm best}\) como incumbente entera; el pseudocódigo puede devolverla fraccionaria si no halla una solución entera.
 - Ignora “/173” como contador de página: el PDF tiene 175 páginas.
 - No asumas una clave del examen de referencia; no existe una clave oficial en los archivos.
 

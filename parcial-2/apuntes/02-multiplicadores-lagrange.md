@@ -59,7 +59,7 @@ Hay un multiplicador por restricción. Se resuelve \(\nabla_x\mathcal L=0\) junt
 - **Curva sobre superficie** (pp. 15–17): se construye el Lagrangiano, se derivan las variables y el multiplicador, y se reporta un candidato numérico.
 - **Esfera y distancias** (p. 19): los ejercicios convierten “punto más cercano” en minimizar una distancia (o su cuadrado) bajo una igualdad geométrica.
 - **Intersecciones** (p. 20): varias igualdades geométricas requieren varios multiplicadores.
-- **Producción en tres fábricas** (pp. 148–149): el coste separable cuadrático y la igualdad \(x+y+z=1100\) producen las ecuaciones \(6x=\lambda,\ 2y=\lambda,\ 4z=\lambda\). En el punto interior, se igualan los costes marginales de las fábricas; la diapositiva deriva además la distribución numérica. La relación de costes marginales se usa como conocimiento teórico, sin entregar el ejercicio resuelto como práctica.
+- **Producción en tres fábricas** (pp. 148–149): el coste separable cuadrático y la igualdad \(x+y+z=1100\) producen las ecuaciones \(6x=\lambda,\ 2y=\lambda,\ 4z=\lambda\). En el punto interior, se igualan los costes marginales de las fábricas; la diapositiva deriva además la distribución numérica. La relación de costes marginales se usa como conocimiento teórico, sin entregar el ejercicio resuelto como práctica. **Discrepancia de la fuente:** los costes de p. 148 suman una constante de 900, pero el modelo de p. 149 escribe +1100; el error cambia el coste total en 200, pero no las derivadas ni Q72.
 
 Los ejercicios también ilustran que se puede comparar la formulación de Lagrange con la eliminación/sustitución cuando sea posible. No es necesario memorizar el desarrollo numérico para reconocer el método.
 
