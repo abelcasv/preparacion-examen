@@ -198,7 +198,7 @@ El examen tiene 9 páginas, 48 signos de interrogación, una afirmación sin alt
 | 8 | RMSProp no indica parámetros suficientes; criterio de intervalo mínimo usa símbolos no definidos. | No inventar datos ausentes ni presentar cálculo no reproducible. |
 | 8–9 | Comparación “aproximada vs exacta” duplicada y formulada como absoluta. | Comparaciones centradas en una propiedad concreta. |
 
-El análisis extendido se conserva en [el informe preliminar](../informe-auditoria-preliminar-segundo-parcial.md).
+El análisis extendido se conserva en [el informe preliminar](informe-auditoria-preliminar-segundo-parcial.md).
 
 ## Lista de correcciones necesarias para estudiar con seguridad
 

@@ -21,9 +21,9 @@ Además, el PDF docente contiene errores verificables y ejercicios con condicion
 
 | Ruta | Contenido | Uso |
 |---|---|---|
-| parcial-2/diapositivas/Tema 3 - Métodos con restricciones.pdf | Fuente oficial, 175 páginas | Revisada completa, texto y visuales |
-| parcial-1/preguntas/1 parcial oh (1).pdf | Examen de referencia, 9 páginas | Revisado completo; no contiene respuestas marcadas ni clave |
-| parcial-1/diapositivas/Apuntes Introducción.pdf, Apuntes Tema2.pdf, Apuntes Motor Redes Neuronales.pdf | Apuntes de temas del primer parcial | No comparables con Tema 3 |
+| ../diapositivas/Tema 3 - Métodos con restricciones.pdf | Fuente oficial, 175 páginas | Revisada completa, texto y visuales |
+| ../../parcial-1/preguntas/1 parcial oh (1).pdf | Examen de referencia, 9 páginas | Revisado completo; no contiene respuestas marcadas ni clave |
+| ../../parcial-1/diapositivas/Apuntes Introducción.pdf, Apuntes Tema2.pdf, Apuntes Motor Redes Neuronales.pdf | Apuntes de temas del primer parcial | No comparables con Tema 3 |
 | Apuntes de Tema 3 y banco del segundo parcial | No encontrados en las carpetas disponibles | Pendientes imprescindibles |
 
 ## Cobertura página por página y sección
