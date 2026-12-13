@@ -34,7 +34,7 @@ Para validar que el HTML está actualizado y ejecutar las pruebas:
     python scripts/build_practica.py --check
     python -m unittest discover -s tests -v
 
-En la última verificación, `--check` confirmó 74 preguntas, 16 globales y cuatro explicaciones por pregunta; las 10 pruebas automatizadas pasaron. No se requiere ninguna biblioteca externa de Python. El historial de resultados, si el navegador permite localStorage en archivos locales, se guarda solo en ese navegador; la práctica funciona aunque el almacenamiento esté bloqueado.
+En la última verificación, `--check` confirmó 74 preguntas, 16 globales y cuatro explicaciones por pregunta; las 10 pruebas automatizadas pasaron. No se requiere ninguna biblioteca externa de Python. El historial de resultados, si el navegador permite localStorage en archivos locales, se guarda solo en ese navegador; la práctica funciona aunque el almacenamiento esté bloqueado. Las expresiones matemáticas aparecen en notación LaTeX como texto, sin composición tipográfica.
 
 ## Auditorías
 
