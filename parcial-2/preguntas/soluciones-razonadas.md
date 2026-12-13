@@ -157,10 +157,11 @@ Cada inciso indica por qué la clave es correcta y por qué cada distractor no l
 - d) Incorrecta: puede haber muchas variables y restricciones, no solo binarias.
 
 ### Q26 — b
-- a) Incorrecta: redondear puede empeorar el objetivo e incluso violar restricciones.
-- b) Correcta: el redondeo coordenada a coordenada no conserva necesariamente factibilidad ni optimalidad entera.
-- c) Incorrecta: la relajación sí conserva el objetivo.
-- d) Incorrecta: las variables enteras pueden aparecer en desigualdades lineales.
+- a) Incorrecta: relajar la integralidad amplía el conjunto factible; el óptimo relajado puede ser fraccionario.
+- b) Correcta: la relajación proporciona una cota, pero su solución no necesariamente es factible para el problema entero. En p. 95, además, el pseudocódigo asigna esa solución a \(x_{\rm best}\) antes de comprobar integralidad; si la cola se agota sin hallar una solución entera, puede devolver el punto fraccionario inicial. Es una lectura crítica del pseudocódigo impreso, no una versión corregida del algoritmo.
+- c) Incorrecta: que el óptimo de la relajación sea fraccionario no demuestra que no existan soluciones enteras factibles.
+- d) Incorrecta: guardar la solución relajada como \(x_{\rm best}\) no la modifica ni la hace entera.
+- **Atribución:** la cautela sobre el retorno se deduce del orden de las líneas del pseudocódigo de p. 95; la diapositiva no lo advierte.
 
 ### Q27 — b
 - a) Incorrecta: la primera igualdad fija un valor fraccionario no permitido y no cubre los enteros factibles.
@@ -301,7 +302,7 @@ Cada inciso indica por qué la clave es correcta y por qué cada distractor no l
 - d) Incorrecta: omite dos fábricas.
 
 ### Q50 — a
-- a) Correcta: \(F_i y_i\) cobra el fijo solo si se usa la compañía, y \(x_i\le M_i y_i\) liga uso y minutos.
+- a) Correcta: \(F_i y_i\) cobra el fijo solo si se usa la compañía, y \(x_i\le M_i y_i\) liga uso y minutos. Esta pregunta evalúa únicamente ese enlace; no valida la igualdad total de minutos ni las unidades del ejemplo de pp. 164–165.
 - b) Incorrecta: restar el fijo premia contratarlo y permite minutos sin activar la tarifa.
 - c) Incorrecta: minutos no son una variable binaria.
 - d) Incorrecta: cobraría el fijo a todas las compañías aun sin usarlas.

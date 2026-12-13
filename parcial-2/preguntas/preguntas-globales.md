@@ -77,7 +77,7 @@ d) \(i=1\) y \(j=1,2\).
 ## Q50 — Activación de tarifa fija
 **Origen:** pp. 164–165.
 
-Si \(x_i\ge0\) son minutos en compañía \(i\), \(y_i\) indica uso y hay tarifa fija, ¿qué forma liga minutos y activación?
+Tomando solo el enlace lógico de activación del ejemplo (sin validar la ecuación del total de minutos ni las unidades tarifarias, que discrepan entre las pp. 164–165), si \(x_i\ge0\) son minutos en compañía \(i\), \(y_i\) indica uso y hay tarifa fija, ¿qué forma liga minutos y activación?
 
 a) Añadir coste fijo \(F_i y_i\) al objetivo y \(x_i\le M_i y_i\).  
 b) Restar \(F_i y_i\) y permitir \(x_i>0\) cuando \(y_i=0\).  

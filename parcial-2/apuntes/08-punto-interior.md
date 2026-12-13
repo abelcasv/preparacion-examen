@@ -64,7 +64,7 @@ Al crecer \(\rho\), la barrera pesa menos y el minimizador se aproxima a la fron
 
 ## 6. Ejemplos y casos de p. 140–150
 
-Las pp. 140–142 comparan gráficamente soluciones con parámetros de barrera distintos. Las pp. 146–150 son ejercicios: aquí se extraen la lectura de dominios, restricciones y fronteras, pero no se desarrollan soluciones numéricas ni código. El ejercicio de coste cuadrático y producción de pp. 148–149 aplica Lagrange y se explica en [multiplicadores de Lagrange](02-multiplicadores-lagrange.md); el vector de solución de p. 150 es dimensionalmente inconsistente y se deja señalado en la auditoría.
+Las pp. 140–142 comparan gráficamente soluciones con parámetros de barrera distintos. Las pp. 146–150 son ejercicios: aquí se extraen la lectura de dominios, restricciones y fronteras, pero no se desarrollan soluciones numéricas ni código. El ejercicio de coste cuadrático y producción de pp. 148–149 aplica Lagrange y se explica en [multiplicadores de Lagrange](02-multiplicadores-lagrange.md); p. 149 imprime una constante de coste incompatible con p. 148. El vector de solución de p. 150 es dimensionalmente inconsistente y se deja señalado en la auditoría.
 
 La llamada a fmincon de p. 145 define la función como f, pero usa fun al llamar al optimizador. Es una errata de variable.
 

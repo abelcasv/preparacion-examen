@@ -33,8 +33,8 @@ d) \([0,1]\), independientemente de \(a,b\).
 
 Para despejar \(x_n\) de \(c_1x_1+\cdots+c_nx_n=0\), ¿qué se requiere?
 
-a) Que \(c_n
-e0\).  
+a) Que \(c_n\ne0\).
+
 b) Que \(c_n=0\).  
 c) Que todos los \(c_i\) sean positivos.  
 d) Que la función objetivo sea lineal.
@@ -46,15 +46,12 @@ d) Que la función objetivo sea lineal.
 
 En un candidato regular a extremo local de \(f(x)\) sujeto a una igualdad \(h(x)=0\), ¿qué sistema de primer orden se estudia?
 
-a) \(
-abla f(x)=0\), sin imponer la restricción.  
-b) \(h(x)=0\) y \(
-abla f(x)=\lambda
-abla h(x)\).  
+a) \(\nabla f(x)=0\), sin imponer la restricción.
+
+b) \(h(x)=0\) y \(\nabla f(x)=\lambda\nabla h(x)\).
+
 c) \(f(x)=\lambda h(x)\), sin derivar.  
-d) \(
-abla f(x)\perp
-abla h(x)\).
+d) \(\nabla f(x)\perp\nabla h(x)\).
 
 **Clave:** b.
 
@@ -318,15 +315,18 @@ d) Solo contiene variables binarias y ninguna restricción.
 
 **Clave:** b.
 
-### Q26 — Relajación y redondeo
-**Origen:** pp. 82–83.
+### Q26 — Relajación y candidato inicial
+**Origen:** pp. 82–83, 95; aclaración del auditor sobre el pseudocódigo impreso.
 
-¿Por qué no basta redondear el óptimo de la relajación lineal?
+¿Qué afirmación describe correctamente la solución de la relajación lineal y la inicialización \(x_{\rm best}\leftarrow x\) del pseudocódigo de p. 95?
 
-a) Porque el redondeo siempre mejora el objetivo.  
-b) Porque puede violar restricciones y no garantiza el óptimo entero.  
-c) Porque la relajación no tiene función objetivo.  
-d) Porque las variables enteras no pueden aparecer en desigualdades.
+a) La solución relajada siempre satisface la integralidad, así que puede devolverse directamente.
+
+b) La relajación da una cota, pero su solución puede ser fraccionaria; si se agota la cola sin hallar una solución entera, el pseudocódigo puede devolver esa solución fraccionaria inicial.
+
+c) Una solución relajada fraccionaria demuestra que el problema entero es inviable.
+
+d) La inicialización de \(x_{\rm best}\) convierte automáticamente \(x\) en entero.
 
 **Clave:** b.
 
@@ -615,7 +615,7 @@ d) \(i=1\) y \(j=1,2\).
 ### Q50 — Activación de tarifa fija
 **Origen:** pp. 164–165.
 
-Si \(x_i\ge0\) son minutos en compañía \(i\), \(y_i\) indica uso y hay tarifa fija, ¿qué forma liga minutos y activación?
+Tomando solo el enlace lógico de activación del ejemplo (sin validar la ecuación del total de minutos ni las unidades tarifarias, que discrepan entre las pp. 164–165), si \(x_i\ge0\) son minutos en compañía \(i\), \(y_i\) indica uso y hay tarifa fija, ¿qué forma liga minutos y activación?
 
 a) Añadir coste fijo \(F_i y_i\) al objetivo y \(x_i\le M_i y_i\).  
 b) Restar \(F_i y_i\) y permitir \(x_i>0\) cuando \(y_i=0\).  
